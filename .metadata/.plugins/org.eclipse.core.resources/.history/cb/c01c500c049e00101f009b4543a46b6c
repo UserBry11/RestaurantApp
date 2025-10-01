@@ -1,0 +1,23 @@
+package main.java.com.classwork.myproject1.model;
+
+public class Customer {
+	private static int customer_id;
+	private static String name;
+	private static String email;
+	
+	
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
+
+class RegularCustomer extends Customer {
+	
+}
+
+class PremiumCustomer extends Customer {
+	
+}

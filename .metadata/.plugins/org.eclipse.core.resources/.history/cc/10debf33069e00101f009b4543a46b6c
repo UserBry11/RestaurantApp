@@ -1,0 +1,12 @@
+package main.java.com.classwork.myproject1.customer;
+
+public class RegularCustomer extends Customer {
+	private String customerType;
+	private int discount;
+	
+	public RegularCustomer(String name, String email, String customerType, int discount) {
+		super(name, email);
+		this.customerType = customerType;
+		this.discount = discount;
+	}
+}

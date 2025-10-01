@@ -1,0 +1,23 @@
+package main.java.com.classwork.myproject1;
+
+//Employee.java (your existing class)
+public class Employee {
+ private String name;
+ private String address;
+ private double salary;
+ private String jobTitle;
+
+ public Employee(String name, String address, double salary, String jobTitle){
+     this.name = name;
+     this.address = address;
+     // You might want to initialize salary and jobTitle here as well
+ }
+
+ public void calculateBonus(){
+     System.out.println("Print employee bonus.");
+ }
+
+ public String generatePerformanceReport(){
+     return "This is the performance report for employee";
+ }
+}

@@ -1,0 +1,6 @@
+package main.java.com.classwork.myproject1.model;
+import main.java.com.classwork.myproject1.Customer;
+
+public class RegularCustomer extends Customer {
+	
+}

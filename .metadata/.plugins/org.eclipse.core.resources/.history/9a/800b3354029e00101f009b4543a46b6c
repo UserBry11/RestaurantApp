@@ -1,0 +1,10 @@
+package main.java.com.classwork.myproject1;
+
+public class MainApp {
+    public static void main(String[] args) {
+        // Create an Employee object
+        Employee emp1 = new Employee("Alice Smith", "123 Main St", 60000.0, "Software Engineer");
+        emp1.calculateBonus();
+
+    }
+}

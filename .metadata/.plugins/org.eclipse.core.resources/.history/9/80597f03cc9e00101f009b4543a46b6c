@@ -1,0 +1,12 @@
+package main.java.com.classwork.myproject1.restaurant;
+
+import java.util.ArrayList;
+
+public class Restaurant {
+
+	private long id;
+	private String name;
+	private List<MenuItems> menuItems = new ArrayList<>();
+	
+
+}

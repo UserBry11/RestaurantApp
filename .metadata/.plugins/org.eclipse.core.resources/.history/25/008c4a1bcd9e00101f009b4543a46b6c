@@ -1,0 +1,25 @@
+package main.java.com.classwork.myproject1.restaurant;
+import main.java.com.classwork.myproject1.MenuItem;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Restaurant {
+
+	private long id;
+	private String name;
+	private List<MenuItem> menuItems = new ArrayList<>();
+	
+	public Restaurant(long id, String name) {
+		this.id = id;
+		this.name = name;
+	}
+	
+	public long getId() {
+		return id;
+	}
+	
+	public String getName() {
+		return name;
+	}
+}
